@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BOOST GYM｜今度こそ、続くジムへ。（ポートフォリオ用の架空サイト）</title>
+  <meta name="claude:search" content="A landing page for a fictional 24-hour gym called BOOST GYM, made as a web design portfolio piece. Visitors read the gym's reasons, facilities, support, prices, trial flow and FAQ, then reach a free trial button. White, silver and deep green design with a full-width hero photo area, responsive for phone and PC.">
+  <meta name="description" content="迷わない、待たない、諦めない。初心者から上級者まで、あらゆるステージに伴走するジム。※ポートフォリオ用に制作した架空のジムのサイトです。">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header__inner">
+    <a class="logo" href="#top" aria-label="BOOST GYM トップへ">
+      <span class="logo__main">BOOST GYM</span>
+      <span class="logo__sub">24H FITNESS</span>
+    </a>
+    <nav class="nav" aria-label="メインメニュー">
+      <a href="#reasons">選ばれる理由</a>
+      <a href="#facilities">設備</a>
+      <a href="#price">料金</a>
+      <a href="#trial">体験の流れ</a>
+      <a href="#faq">よくある質問</a>
+    </nav>
+    <a class="btn btn--small" href="#reserve"><span class="pc-only">無料体験を予約する</span><span class="sp-only">無料体験</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1 最初の画面 -->
+  <section class="hero">
+    <div class="hero__photo photo photo--hero" role="img" aria-label="トレーニング中の人物の写真"></div>
+    <div class="hero__inner">
+      <span class="silver-rule" aria-hidden="true"></span>
+      <p class="hero__catch">迷わない、待たない、諦めない。</p>
+      <h1 class="hero__title"><span class="ph">今度こそ、</span><span class="ph">続くジムへ。</span></h1>
+      <p class="hero__lead"><span class="ph">初心者から上級者まで、</span><span class="ph">あらゆるステージに伴走するジム。</span></p>
+      <div class="hero__cta pc-only">
+        <a class="btn btn--white" href="#reserve">無料体験を予約する<span class="btn__arrow" aria-hidden="true">→</span></a>
+        <p class="hero__note">入会金0円の特典あり／プランの説明はご希望の方だけ／体験は約60分</p>
+        <p class="hero__note hero__note--sub">6:00〜24:00営業／〇〇駅から徒歩3分／混雑状況をLINEで確認</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="sp-cta sp-only">
+    <a class="btn btn--primary btn--block" href="#reserve">無料体験を予約する<span class="btn__arrow" aria-hidden="true">→</span></a>
+    <p class="perk-line">入会金0円の特典あり</p>
+    <p class="note">プランの説明はご希望の方だけ／体験は約60分</p>
+    <ul class="chips">
+      <li>6:00〜24:00営業</li>
+      <li>〇〇駅から徒歩3分</li>
+      <li>混雑状況をLINEで確認</li>
+    </ul>
+  </div>
+
+  <!-- 2 こんな経験、ありませんか -->
+  <section class="section section--alt" id="worries">
+    <div class="container">
+      <p class="section__label">こんな経験、ありませんか</p>
+      <h2 class="section__title"><span class="ph">ジムが続かなかったのは、</span><span class="ph">あなたのせいじゃない。</span></h2>
+      <ul class="grid grid--3 worries">
+        <li class="card"><span class="ph">マシンの使い方が分からず、</span><span class="ph">いつも同じメニューばかりだった</span></li>
+        <li class="card">使いたいマシンが空くのを待つだけで疲れた</li>
+        <li class="card"><span class="ph">一人だと成果が見えず…、</span><span class="ph">気づけば行かなくなっていた</span></li>
+      </ul>
+      <p class="section__closing"><span class="ph">BOOST GYMは、この3つを</span><span class="ph">なくすことから設計しました。</span></p>
+    </div>
+  </section>
+
+  <!-- 3 選ばれる3つの理由 -->
+  <section class="section" id="reasons">
+    <div class="container">
+      <p class="section__label">選ばれる3つの理由</p>
+      <h2 class="section__title"><span class="ph">迷わない。</span><span class="ph">待たない。</span><span class="ph">諦めない。</span></h2>
+      <div class="grid grid--3">
+        <article class="card reason">
+          <span class="reason__icon" aria-hidden="true">01</span>
+          <h3 class="reason__title">迷わない</h3>
+          <p>初回60分のオリエンテーションで、あなた専用のメニューを作ります。マシンには、使い方の動画につながるQRコード付き。</p>
+        </article>
+        <article class="card reason">
+          <span class="reason__icon" aria-hidden="true">02</span>
+          <h3 class="reason__title">待たない</h3>
+          <p>約300㎡に、パワーラック4台・マシン20台。いまの混み具合は、LINEで確かめてから来られます。</p>
+        </article>
+        <article class="card reason">
+          <span class="reason__icon" aria-hidden="true">03</span>
+          <h3 class="reason__title">諦めない</h3>
+          <p>月1回の振り返りで、記録と次の目標を一緒に確かめます。2週間来られていないときは、スタッフからLINEで声をかけます。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 設備とスペース -->
+  <section class="section section--alt" id="facilities">
+    <div class="container">
+      <p class="section__label">設備とスペース</p>
+      <h2 class="section__title"><span class="ph">使いたいときに、</span><span class="ph">使いたいマシンを。</span></h2>
+      <p class="section__lead">トレーニングエリアは約300㎡。人気のマシンは複数台そろえ、混み合う時間でも待たずに回れるようにしています。</p>
+      <div class="grid grid--2 areas">
+        <figure class="area">
+          <div class="photo photo--free-weight" role="img" aria-label="フリーウェイトエリアの写真"></div>
+          <figcaption>
+            <h3 class="area__title">フリーウェイト</h3>
+            <p>パワーラック4台、ダンベル1〜40kg。中上級者も物足りなさを感じない本格派。</p>
+          </figcaption>
+        </figure>
+        <figure class="area">
+          <div class="photo photo--machine" role="img" aria-label="マシンエリアの写真"></div>
+          <figcaption>
+            <h3 class="area__title">マシン</h3>
+            <p>筋トレマシン20台。使い方は、QRコードの動画ですぐ確かめられます。</p>
+          </figcaption>
+        </figure>
+        <figure class="area">
+          <div class="photo photo--cardio" role="img" aria-label="有酸素エリアの写真"></div>
+          <figcaption>
+            <h3 class="area__title">有酸素</h3>
+            <p>ランニングマシンやバイクなど12台。</p>
+          </figcaption>
+        </figure>
+        <figure class="area">
+          <div class="photo photo--stretch" role="img" aria-label="ストレッチエリアの写真"></div>
+          <figcaption>
+            <h3 class="area__title">ストレッチ</h3>
+            <p>トレーニングの前後に体をほぐせる専用スペース。</p>
+          </figcaption>
+        </figure>
+      </div>
+      <p class="note note--center">いまの混雑状況は、LINEで確認できます。</p>
+    </div>
+  </section>
+
+  <!-- 5 サポート -->
+  <section class="section" id="support">
+    <div class="container">
+      <p class="section__label">サポート</p>
+      <h2 class="section__title"><span class="ph">一人にしない</span><span class="ph">仕組みがあります。</span></h2>
+      <ol class="grid grid--4 steps">
+        <li class="card step">
+          <span class="tag">初回・60分</span>
+          <h3 class="step__title">オリエンテーション</h3>
+          <p>目標と生活のリズムを聞いて、無理のないメニューを作ります。</p>
+        </li>
+        <li class="card step">
+          <span class="tag">毎回</span>
+          <h3 class="step__title">迷ったらスタッフへ</h3>
+          <p>10:00〜21:00はスタッフがいます。マシンのQRコードから使い方の動画も見られます。</p>
+        </li>
+        <li class="card step">
+          <span class="tag">月1回・スタンダードプラン</span>
+          <h3 class="step__title">振り返り</h3>
+          <p>記録を一緒に見て、メニューと目標を見直します。</p>
+        </li>
+        <li class="card step">
+          <span class="tag">その後</span>
+          <h3 class="step__title">来られない日が続いたら</h3>
+          <p>2週間来館がないときは、LINEで声をかけます。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 6 通う場面と3か月後 -->
+  <section class="section section--alt" id="scenes">
+    <div class="container">
+      <p class="section__label">通う場面と3か月後</p>
+      <h2 class="section__title"><span class="ph">あなたの毎日に、</span><span class="ph">ジムの時間を。</span></h2>
+      <div class="scenes">
+        <div class="photo photo--scene scenes__photo" role="img" aria-label="ジムに通う場面の写真"></div>
+        <div class="scenes__list">
+          <div class="card scene"><h3 class="scene__time">朝6時</h3><p>出勤前の30分で、頭も体もすっきり。</p></div>
+          <div class="card scene"><h3 class="scene__time">夜19時</h3><p>仕事帰りにそのまま。スタッフに相談しながら進められます。</p></div>
+          <div class="card scene"><h3 class="scene__time">夜22時</h3><p>混雑が落ち着いた時間に、自分のペースで。</p></div>
+          <p class="scenes__future"><span class="ph">階段が少し楽になった。</span><span class="ph">服を選ぶのが楽しくなった。</span><span class="ph">そんな変化を、</span><span class="ph">記録で一緒に確かめていきます。</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 料金 -->
+  <section class="section" id="price">
+    <div class="container">
+      <p class="section__label">料金</p>
+      <h2 class="section__title"><span class="ph">続けやすい、</span><span class="ph">シンプルな料金。</span></h2>
+      <div class="grid grid--3 plans">
+        <article class="card plan">
+          <h3 class="plan__name">ライト</h3>
+          <p class="plan__price">月3,980円<small>（税込）</small></p>
+          <p>営業時間中はいつでも利用、初回のオリエンテーション</p>
+        </article>
+        <article class="card plan">
+          <h3 class="plan__name">スタンダード</h3>
+          <p class="plan__price">月6,980円<small>（税込）</small></p>
+          <p>一人だとサボりがちな方向け。ライトの内容に加え、月1回の振り返りとメニューの見直し</p>
+        </article>
+        <article class="card plan">
+          <h3 class="plan__name">パーソナルトレーニング（追加）</h3>
+          <p class="plan__price">1回4,400円<small>（税込）</small></p>
+          <p>はじめの数回で、正しいフォームと自分のメニューを身につける。どちらのプランにも追加できる</p>
+        </article>
+      </div>
+      <p class="section__lead">はじめはパーソナルトレーニングで基本と自信を身につけ、慣れたら自分のペースで。だから月額は、続けやすい価格にしています。</p>
+      <p class="perk"><span class="ph">体験から7日以内のご入会で、</span><span class="ph">入会金5,500円が0円に。</span></p>
+      <div class="cta">
+        <a class="btn btn--primary" href="#reserve">無料体験を予約する<span class="btn__arrow" aria-hidden="true">→</span></a>
+        <p class="note"><span class="ph">プランの説明はご希望の方だけ。</span><span class="ph">体験の当日に入会を決める必要はありません。</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 無料体験の流れ -->
+  <section class="section section--alt" id="trial">
+    <div class="container">
+      <p class="section__label">無料体験の流れ</p>
+      <h2 class="section__title"><span class="ph">無料体験は、</span><span class="ph">見学だけでも大丈夫。</span></h2>
+      <ol class="grid grid--4 steps">
+        <li class="card step"><span class="tag">STEP 1・約1分</span><h3 class="step__title">Webで予約</h3><p>日時を選んで送るだけ。</p></li>
+        <li class="card step"><span class="tag">STEP 2・15分</span><h3 class="step__title">来館、館内のご案内</h3></li>
+        <li class="card step"><span class="tag">STEP 3・30分</span><h3 class="step__title">マシンの体験</h3><p>スタッフと一緒に、気になるマシンを試します。</p></li>
+        <li class="card step"><span class="tag">STEP 4・15分（希望者のみ）</span><h3 class="step__title">ご相談</h3><p>プランの説明は、ご希望の方にだけ行います。</p></li>
+      </ol>
+      <p class="note note--center"><span class="ph">持ち物：</span><span class="ph">動きやすい服、室内用の運動靴、タオル、飲み物</span></p>
+    </div>
+  </section>
+
+  <!-- 9 よくある質問 -->
+  <section class="section" id="faq">
+    <div class="container">
+      <p class="section__label">よくある質問</p>
+      <h2 class="section__title">よくある質問</h2>
+      <div class="grid grid--2 faq">
+        <details class="card faq__item" open>
+          <summary>運動の経験がまったくなくても大丈夫ですか？</summary>
+          <p>はい。初回のオリエンテーションで、マシンの使い方から一緒に確かめます。</p>
+        </details>
+        <details class="card faq__item" open>
+          <summary>体験の後に、入会をすすめられませんか？</summary>
+          <p>プランの説明はご希望の方だけです。体験だけでお帰りいただいてかまいません。</p>
+        </details>
+        <details class="card faq__item" open>
+          <summary>混む時間帯はありますか？</summary>
+          <p>平日の18時〜20時がもっとも混み合います。いまの混雑状況は、LINEで確認できます。</p>
+        </details>
+        <details class="card faq__item" open>
+          <summary>スタッフがいない時間も使えますか？</summary>
+          <p>はい。6:00〜24:00の営業時間中はいつでも使えます。スタッフがいるのは10:00〜21:00です。</p>
+        </details>
+        <details class="card faq__item" open>
+          <summary>プランはあとから変えられますか？</summary>
+          <p>はい。翌月から変更できます。</p>
+        </details>
+        <details class="card faq__item" open>
+          <summary>退会の手続きは？</summary>
+          <p>退会したい月の前月末までに、館内またはWebで手続きできます。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 最後の予約エリアとアクセス -->
+  <section class="section section--alt" id="reserve">
+    <div class="container">
+      <p class="section__label">最後の予約エリアとアクセス</p>
+      <h2 class="section__title"><span class="ph">今度こそ続くかどうか、</span><span class="ph">確かめに来てください。</span></h2>
+      <p class="section__lead"><span class="ph">迷わない、待たない、諦めない。</span><span class="ph">BOOST GYMで、新しいスタートを。</span></p>
+      <div class="cta">
+        <a class="btn btn--primary" href="#reserve">無料体験を予約する<span class="btn__arrow" aria-hidden="true">→</span></a>
+        <p class="note">入会金0円の特典あり／プランの説明はご希望の方だけ</p>
+      </div>
+      <div class="access">
+        <div class="access__text">
+          <h3 class="access__title">アクセス</h3>
+          <p>〇〇駅から徒歩3分<br>営業時間 6:00〜24:00<br>（スタッフは10:00〜21:00）</p>
+        </div>
+        <div class="map" role="img" aria-label="地図（架空の所在地のため表示していません）"><span>地図</span></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p class="footer__logo">BOOST GYM</p>
+    <p>〇〇駅から徒歩3分／営業時間 6:00〜24:00</p>
+    <p class="footer__note">※このサイトはポートフォリオ用の架空のジムです。予約などの機能は動きません。</p>
+  </div>
+</footer>
+
+</body>
+</html>
