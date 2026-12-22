@@ -105,7 +105,7 @@ div.sp-only { display: block; }
 .logo__sub { font-weight: 700; font-size: 9px; letter-spacing: 0.3em; color: var(--muted); }
 .nav { display: none; }
 
-/* ---------- 写真（仮置き：あとで画像に差し替え） ---------- */
+/* ---------- 写真（Pexelsの無料素材。条件: https://www.pexels.com/license/） ---------- */
 .photo {
   position: relative;
   background-color: #8E8E93;
@@ -114,6 +114,13 @@ div.sp-only { display: block; }
   border-radius: var(--radius);
   aspect-ratio: 16 / 10;
 }
+
+/* 各写真。読み込み前はグレーの背景色が見える */
+.photo--free-weight { background-image: url("https://images.pexels.com/photos/3916766/pexels-photo-3916766.jpeg?auto=compress&cs=tinysrgb&w=800"); }
+.photo--machine     { background-image: url("https://images.pexels.com/photos/40371840/pexels-photo-40371840.jpeg?auto=compress&cs=tinysrgb&w=800"); }
+.photo--cardio      { background-image: url("https://images.pexels.com/photos/40006615/pexels-photo-40006615.jpeg?auto=compress&cs=tinysrgb&w=800"); }
+.photo--stretch     { background-image: url("https://images.pexels.com/photos/3931120/pexels-photo-3931120.jpeg?auto=compress&cs=tinysrgb&w=800"); background-position: 55% center; }
+.photo--scene       { background-image: url("https://images.pexels.com/photos/3839506/pexels-photo-3839506.jpeg?auto=compress&cs=tinysrgb&w=1200"); background-position: 60% center; }
 
 /* ---------- 1 最初の画面 ---------- */
 .hero {
@@ -129,6 +136,14 @@ div.sp-only { display: block; }
   inset: 0;
   border-radius: 0;
   aspect-ratio: auto;
+}
+/* 人物が右側に来るよう、写真だけ左右反転して表示 */
+.hero__photo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("https://images.pexels.com/photos/5327551/pexels-photo-5327551.jpeg?auto=compress&cs=tinysrgb&w=1920") 30% center / cover no-repeat;
+  transform: scaleX(-1);
 }
 .hero__photo::after {
   content: "";
