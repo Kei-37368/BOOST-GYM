@@ -169,10 +169,20 @@ div.sp-only { display: block; }
 .section { padding: 64px 0; }
 .section--alt { background: var(--alt); }
 .section__label {
-  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 900;
   font-size: 12px;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.16em;
   color: var(--green);
+}
+/* ラベルの前のシルバーの短い線 */
+.section__label::before {
+  content: "";
+  width: 24px;
+  height: 2px;
+  background: var(--silver-line);
 }
 .section__title {
   margin-top: 8px;
