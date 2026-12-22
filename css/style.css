@@ -137,13 +137,33 @@ div.sp-only { display: block; }
   border-radius: 0;
   aspect-ratio: auto;
 }
-/* 人物が右側に来るよう、写真だけ左右反転して表示 */
-.hero__photo::before {
-  content: "";
+.hero__photo { background-color: var(--green-dark); }
+
+/* 背景の写真3枚を、6秒ごとにゆっくり切り替える（ボタンなし） */
+.hero__slide {
   position: absolute;
   inset: 0;
-  background: url("../images/hero.jpg") 30% center / cover no-repeat;
-  transform: scaleX(-1);
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: 0;
+  animation: hero-fade 18s ease-in-out infinite backwards;
+}
+/* 1枚目は人物が右側に来るよう左右反転。読み込んだ時点ですでに見えている */
+.hero__slide--1 { background-image: url("../images/hero.jpg");   background-position: 30% center; transform: scaleX(-1); animation-delay: -1.08s; }
+.hero__slide--2 { background-image: url("../images/hero-2.jpg"); background-position: 65% center; animation-delay: 4.92s; }
+.hero__slide--3 { background-image: url("../images/hero-3.jpg"); background-position: 60% center; animation-delay: 10.92s; }
+
+@keyframes hero-fade {
+  0%   { opacity: 0; scale: 1; }
+  6%   { opacity: 1; }
+  33%  { opacity: 1; }
+  39%  { opacity: 0; scale: 1.08; }
+  100% { opacity: 0; scale: 1.08; }
+}
+/* 動きを減らす設定の人には、1枚目だけを止めて見せる */
+@media (prefers-reduced-motion: reduce) {
+  .hero__slide { animation: none; }
+  .hero__slide--1 { opacity: 1; }
 }
 .hero__photo::after {
   content: "";

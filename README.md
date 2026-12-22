@@ -11,7 +11,7 @@
 
 - `index.html` … ページ本体（全10セクション）
 - `css/style.css` … スタイル（スマホが基本、768px〜タブレット、1024px〜PC）
-- `images/` … 写真（6枚）
+- `images/` … 写真（最初の画面の3枚を含む8ファイル）
 
 ## 確かめ方
 
@@ -23,7 +23,9 @@
 
 | 場所 | 写真 |
 | --- | --- |
-| 最初の画面（左右反転して使用） | https://www.pexels.com/photo/a-man-carrying-a-weight-plate-5327551/ |
+| 最初の画面1枚目（左右反転して使用） | https://www.pexels.com/photo/a-man-carrying-a-weight-plate-5327551/ |
+| 最初の画面2枚目・通う場面 | https://www.pexels.com/photo/man-in-gray-tank-top-holding-black-dumbbells-3839506/ |
+| 最初の画面3枚目・有酸素 | https://www.pexels.com/photo/woman-exercising-on-treadmill-in-modern-gym-40006615/ |
 | フリーウェイト | https://www.pexels.com/photo/black-and-red-dumbbells-on-brown-wooden-floor-3916766/ |
 | マシン | https://www.pexels.com/photo/modern-gym-equipment-in-spacious-fitness-center-40371840/ |
 | 有酸素 | https://www.pexels.com/photo/woman-exercising-on-treadmill-in-modern-gym-40006615/ |
